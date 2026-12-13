@@ -1,5 +1,6 @@
 # Changelog
 
+[2.2.0]: https://github.com/johnarp/galactas-guide/releases/tag/v2.2.0
 [2.1.0]: https://github.com/johnarp/galactas-guide/releases/tag/v2.1.0
 [2.0.0]: https://github.com/johnarp/galactas-guide/releases/tag/v2.0.0
 [1.8.0]: https://github.com/johnarp/galactas-guide/releases/tag/v1.8.0
@@ -25,6 +26,19 @@
 [1.1.0]: https://github.com/johnarp/galactas-guide/releases/tag/v1.1.0
 [1.0.1]: https://github.com/johnarp/galactas-guide/releases/tag/v1.0.1
 [1.0.0]: https://github.com/johnarp/galactas-guide/releases/tag/v1.0.0
+
+## [2.2.0] - 2026-12-13
+
+### Added
+
+- Dracula
+- Toggle to disable the 'Browse heroes' button on the home page
+- Doomsday theme
+- Doom theme and respective font
+
+### Changed
+
+- Tweaked Symbiote and X-Men themes
 
 ## [2.1.0] - 2026-11-13
 

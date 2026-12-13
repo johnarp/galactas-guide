@@ -108,6 +108,7 @@
   --color-text:       #eaf0ff;
   --color-muted:      #9fb0d6;
   --color-selected:   #2f58b5;
+  --radius:           5px;
 }
 
 /* Symbiote: no colour at all, only black, white and grey */
@@ -122,6 +123,7 @@
   --color-muted:      #8c8c8c;
   --color-danger:     #d4d4d4;
   --color-selected:   #3b3b3b;
+  --radius:           0px;
 }
 
 /* Rivals: light, based on the game's own UI. Bright yellow, white page, near-black navigation */
@@ -145,6 +147,7 @@
   --color-link:       #8a6a00;
   --color-focus:      #14141a;
   --icon-filter:      invert(1);
+  --radius:           0px;
 }
 
 /* Thebes: colours sampled from the background image. Violet dusk sky and shadows, rose-brown stone, gold glow */
@@ -200,4 +203,52 @@
   --bg-image:         url("../assets/themes/alchemax.webp");
   --bg-overlay:       color-mix(in srgb, var(--color-bg) 45%, transparent);
   --bg-position:      center top;
+}
+
+/* Doomsday: colours sampled from the background image. The left world (violet dusk and ocean) is the base of the UI; the right world (fire and lightning) is the accent */
+[data-theme="doomsday"] {
+  --color-bg:         #1f1d28;   /* left-side shadow */
+  --color-surface:    #302a37;
+  --color-card:       #433a4a;
+  --color-border:     #5d5161;   /* violet haze */
+  --color-primary:    #f0c869;   /* lightning */
+  --color-on-primary: #1f1d28;
+  --color-text:       #f0e4da;
+  --color-muted:      #c6a69b;
+  --color-selected:   #874739;   /* fire */
+  --color-link:       #8492aa;   /* ocean wave */
+  --color-focus:      #8492aa;
+  --color-bar:        color-mix(in srgb, var(--color-bg) 55%, transparent);
+  --bar-blur:         blur(10px);
+  --bg-image:         url("../assets/themes/doomsday.webp");
+  --bg-overlay:       color-mix(in srgb, var(--color-bg) 45%, transparent);
+  --bg-position:      center;
+}
+
+/* Doom: live-action Doctor Doom. Black shadows, cloak greens, mural gold. Runic headings (assets/fonts/doom-runes.woff2) and a typewriter UI font (Courier Prime, from the menu) */
+@font-face {
+  font-family: "Doom Runes";
+  src: url("../assets/fonts/doom-runes.woff2") format("woff2");
+  font-weight: 100 900;   /* one weight: declared as a range so the browser never fakes bold */
+  font-display: swap;
+}
+[data-theme="doom"] {
+  --color-bg:         #0d0f0d;   /* shadow */
+  --color-surface:    #15251c;   /* deep cloak green */
+  --color-card:       #28402d;
+  --color-border:     #714722;   /* bronze trim */
+  --color-primary:    #31b12e;   /* the poster's DOOMSDAY green */
+  --color-on-primary: #0d0f0d;
+  --color-text:       #e7e7e4;
+  --color-muted:      #bebd7a;   /* lit mist */
+  --color-selected:   #18703c;   /* flag green */
+  --color-title:      #d8b578;   /* mural gold */
+  --color-link:       #d8b578;
+  --color-focus:      #d8b578;
+
+  --font-display:     "Doom Runes", "Courier Prime", monospace;
+  --font-ui:          "Courier Prime", "Courier New", monospace;
+  --title-tracking:   0.08em;
+  --card-name-size:   max(11px, 9cqw);    /* runes are wide */
+  --icon-name-size:   max(12px, 8cqw);
 }

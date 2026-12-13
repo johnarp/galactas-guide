@@ -58,6 +58,11 @@ Then, open `http://localhost:3000` in your browser.
 - Announcement system
 - Alias search
 - Improve look of control bar
+- Remember scroll position
+- `/` on desktop to focus search bar
+- sort by recently changed
+- improve location of 'x' on proficiency banner
+- Fonts in custom themes
 
 ## 🔏 Privacy
 
@@ -79,11 +84,11 @@ views/      pages other than the home page
 
 ## 🙏 Credits
 
-Hero art, icons, and theme backgrounds come from [PSYLOCKE.GG](https://psylocke.gg). Silhouettes and rarity icons come from [Marvel Rivals Skins](https://rivalskins.com). Agent icons for alternate forms come from [Marvel Rivals Fandom](https://marvelrivals.fandom.com/)
+Hero art, icons, and theme backgrounds come from [PSYLOCKE.GG](https://psylocke.gg). Silhouettes and rarity icons come from [Marvel Rivals Skins](https://rivalskins.com). Agent icons for alternate forms come from [Marvel Rivals Fandom](https://marvelrivals.fandom.com/). Doom theme's font (`assets/fonts/doom-runes.woff2`) is derived from Noto Sans Runic, &copy; 2022 The Noto Project Authors.
 
 ## 📄 License
 
-This project is licensed under the [MIT License](./LICENSE).
+This project is licensed under the [MIT License](./LICENSE). This license covers only the code, not any artwork, names, or other game content. The Doom Runes font is licensed separately under the SIL Open Font License 1.1.
 
 ## ⚖️ Legal
 

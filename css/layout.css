@@ -30,6 +30,7 @@
   text-wrap: balance;
 }
 .landing .btn { margin-top: auto; margin-bottom: 14dvh; }
+[data-show-browse="off"] .landing .btn { display: none; }
 
 /* Nav (injected by js/nav.js). Mobile: bottom bar, icons only. */
 .nav {

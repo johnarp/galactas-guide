@@ -443,5 +443,13 @@
         "difficulty"    : 4,
         "role"          : "Strategist",
         "season"        : 11
+    },
+    {
+        "id"            : 1071,
+        "name"          : "Dracula",
+        "color"         : "#e54141",
+        "difficulty"    : 3,
+        "role"          : "Vanguard",
+        "season"        : 11.5
     }
 ]

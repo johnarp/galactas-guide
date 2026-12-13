@@ -23,6 +23,9 @@ export const SETTINGS = [
     label: 'Theme', description: 'Pick a built-in theme or create your own.',
     picker: true },   // opens the themes popup (themes.js)
 
+  { key: 'showBrowse', section: 'Home', default: true,
+    label: 'Browse heroes button', description: 'Show the button under the title on the home page. Off leaves just the title and background; the navigation bar still works.' },
+
   { key: 'viewMode', section: 'View', default: 'cards',
     label: 'Layout',
     description: 'Portrait cards with hero art, or landscape tiles using the rank icon images.',
@@ -103,10 +106,12 @@ export const THEME_GROUPS = ['Core', 'Characters', 'Seasons'];
 export const BUILT_IN_THEMES = [
   ['galacta',   'Galacta',   'Core'],
   ['rivals',    'Rivals',    'Core'],
+  ['doom',      'Doom',      'Characters'],
   ['symbiote',  'Symbiote',  'Characters'],
   ['x-men',     'X-Men',     'Characters'],
   ['alchemax',  'Alchemax',  'Seasons'],
   ['blasphemy', 'Blasphemy', 'Seasons'],
+  ['doomsday',  'Doomsday',  'Seasons'],
   ['thebes',    'Thebes',    'Seasons'],
 ];
 
